@@ -233,7 +233,8 @@
         </defs>
       </svg>
       <h1>Hello, {{ title() }}</h1>
-      <p>Congratulations! Your app is running. 🎉</p>
+      <p appHighlight>Congratulations! Your app is running. 🎉</p>
+      <app-employee-list [message]="'hello from parent'"></app-employee-list>
     </div>
     <div class="divider" role="separator" aria-label="Divider"></div>
     <div class="right-side">
